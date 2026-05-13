@@ -1,0 +1,58 @@
+.eventbrite-insights-wordcloud {
+	margin: 1.75rem 0;
+}
+
+.eventbrite-insights-wordcloud-title {
+	color: #1d2327;
+	font-size: clamp(1.35rem, 2vw, 2rem);
+	font-weight: 800;
+	line-height: 1.2;
+	margin: 0 0 1.2rem;
+}
+
+.eventbrite-insights-wordcloud-cloud {
+	align-items: center;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.75rem 0.85rem;
+	justify-content: center;
+	line-height: 1;
+	padding: 0.75rem 0;
+}
+
+.eventbrite-insights-wordcloud-word {
+	background: var(--ebd-word-bg);
+	border: 1px solid rgba(255, 255, 255, 0.75);
+	border-radius: 999px;
+	box-shadow: 0 10px 24px rgba(29, 35, 39, 0.1), 0 2px 6px rgba(29, 35, 39, 0.08);
+	color: var(--ebd-word-color);
+	display: inline-flex;
+	font-size: var(--ebd-word-size);
+	font-weight: var(--ebd-word-weight);
+	letter-spacing: var(--ebd-word-spacing);
+	line-height: 1.05;
+	max-width: 100%;
+	overflow-wrap: anywhere;
+	padding: 0.38em 0.68em;
+	transform: rotate(var(--ebd-word-rotate));
+	transition: transform 180ms ease, box-shadow 180ms ease, filter 180ms ease;
+	white-space: normal;
+}
+
+.eventbrite-insights-wordcloud-word:hover,
+.eventbrite-insights-wordcloud-word:focus {
+	box-shadow: 0 14px 32px rgba(29, 35, 39, 0.14), 0 4px 10px rgba(29, 35, 39, 0.1);
+	filter: saturate(1.08);
+	transform: rotate(0deg) translateY(-2px) scale(1.04);
+}
+
+@media (max-width: 600px) {
+	.eventbrite-insights-wordcloud-cloud {
+		gap: 0.55rem;
+		justify-content: flex-start;
+	}
+
+	.eventbrite-insights-wordcloud-word {
+		font-size: min(var(--ebd-word-size), 34px);
+	}
+}
